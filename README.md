@@ -153,4 +153,4 @@ For reporting security concerns, see [SECURITY.md](SECURITY.md).
 
 ## License
 
-No license file is currently included. Treat the code as all rights reserved unless a license is added.
+Released under the [MIT License](LICENSE). Treat the code as all rights reserved unless a license is added.
